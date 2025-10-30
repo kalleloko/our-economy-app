@@ -1,0 +1,13 @@
+.eko-badge-checkbox {
+    display: none;
+    + label {
+        filter: grayscale(100%);
+        cursor: pointer;
+        &:hover {
+            filter: grayscale(60%);
+        }
+    }
+    &:checked + label {
+        filter: grayscale(0);
+    }
+}

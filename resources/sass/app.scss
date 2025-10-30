@@ -1,0 +1,47 @@
+// Fonts
+
+// @import url('https://fonts.bunny.net/css?family=Nunito');
+// @import url(https://fonts.bunny.net/css?family=nunito:400,800);
+@import url("https://fonts.bunny.net/css?family=nunito:400,700");
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+// Variables
+@import "variables";
+
+// Bootstrap
+@import "bootstrap/scss/bootstrap";
+
+@import "table";
+@import "chart";
+@import "transactions-table";
+@import "eko-form-elements";
+@import "eko-boostrap-tweaks";
+@import "footer";
+
+td.ignore {
+    opacity: 0.2;
+}
+
+.balance {
+    &.credit {
+        color: green;
+    }
+    &.debt {
+        color: red;
+    }
+    &.big {
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+}
+
+.pagination {
+    margin-top: 1.5rem;
+    .page-link {
+        .year {
+            position: absolute;
+            top: -1.5rem;
+            color: #333;
+        }
+    }
+}

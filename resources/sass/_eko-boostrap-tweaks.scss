@@ -1,0 +1,9 @@
+a.rounded-pill {
+    text-decoration: none;
+}
+
+@media (min-width: 576px) {
+    .modal-dialog {
+        max-width: 900px;
+    }
+}

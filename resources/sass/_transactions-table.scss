@@ -1,0 +1,86 @@
+table.transactions {
+    th {
+        white-space: nowrap;
+        a {
+            text-decoration: none;
+        }
+        &.column-purchase_date {
+            width: 120px;
+        }
+        &.column-value_date {
+            width: 100px;
+            // font-size: 80%;
+        }
+        &.column-accounting_date {
+            width: 100px;
+            // font-size: 80%;
+        }
+        &.column-text {
+        }
+        &.column-verification_nr {
+            width: 100px;
+        }
+        &.column-account {
+            width: 100px;
+        }
+        &.column-amount {
+            width: 100px;
+        }
+        &.column-balance {
+            width: 100px;
+        }
+    }
+    th,
+    td {
+        padding-bottom: 1rem;
+    }
+    tr {
+        &.income {
+            background-color: #e6f7e9;
+        }
+        &:hover {
+        }
+    }
+    td {
+        position: relative;
+        .td-meta {
+            white-space: nowrap;
+            font-weight: 100;
+            position: absolute;
+            left: 1rem;
+            top: 1.75rem;
+            color: #999;
+        }
+        small.td-meta {
+            font-size: 80%;
+        }
+        &.column-purchase_date {
+            font-weight: 800;
+            white-space: nowrap;
+        }
+        &.column-verification_nr,
+        &.column-account {
+            opacity: 0.7;
+            font-size: 80%;
+            white-space: nowrap;
+        }
+        &.column-text {
+        }
+
+        &.column-amount {
+            font-weight: 800;
+            .td-meta {
+                right: 1rem;
+                left: auto;
+            }
+        }
+        &.column-amount,
+        &.column-balance {
+            white-space: nowrap;
+            text-align: right;
+        }
+    }
+    .order-icon {
+        position: absolute;
+    }
+}
